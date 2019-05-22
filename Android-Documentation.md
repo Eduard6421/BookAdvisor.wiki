@@ -31,6 +31,7 @@ The models are sent between the server and the app by json serialization.
 The views are represented by classic android .xml files.
 Controllers connect models and views together with the help of custom adapters.
 
+All the auxiliary libraries are integrated using Gradle.
 List of libraries / third party software used in the application:
 - Retrofit -> networking
 - Google Gson -> json serialization and deserialization
